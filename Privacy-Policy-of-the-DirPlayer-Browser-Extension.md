@@ -1,4 +1,4 @@
-The DirPlayer browser extension ("DirPlayer", "us," or "we") respects your privacy, and we want you to understand how your information may be stored or shared. This privacy policy ("Privacy Policy") sets forth the privacy practices and policies governing Ruffle.
+The DirPlayer browser extension ("DirPlayer", "us," or "we") respects your privacy, and we want you to understand how your information may be stored or shared. This privacy policy ("Privacy Policy") sets forth the privacy practices and policies governing DirPlayer.
 
 DirPlayer is a player for Shockwave content. When you visit a web site, DirPlayer will search the site's HTML for embedded Shockwave content. We do not store nor transmit your browsing activity.
 
