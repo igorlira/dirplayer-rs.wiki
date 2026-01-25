@@ -7,6 +7,7 @@ Blackstreet Pinball | Working |   | http://dantowitz.com/Pinball/pinballOnShock
 Nomiss | Working |   | https://web.archive.org/web/20000303154314id_/http://www.marioparty2.com/pirate_game.html
 LEGO RoboRiders Onyx | Working |   | https://index.maskofdestiny.com/LEGO/gms/download/Roboriders/
 Melon Mayhem | Working |   | https://web.archive.org/web/20000229222617id_/http://www.marioparty2.com/western_game.html
+Namedude Quests | Working |  | https://namedudequests.net/mitzi/11.php
 Donkey Kong 64 Lore Quiz | Partial | Movie loads, intro plays, then black screen | https://web.archive.org/web/20000408163725id_/http://www.donkey-kong.com:80/english/lore/lore.html
 Crazy Counting | Partial | Movie loads, menu displayed, UI doesn’t respond | https://web.archive.org/web/20000304171631id_/http://www.marioparty2.com/mystery_game.html
 Infestation | Broken | Movie loads, bitmaps incorrectly decoded | https://web.archive.org/web/20040409220201id_/http://dave-cole.com/infest/showinfest.htm
