@@ -5,7 +5,6 @@ FurniFactory | Playable |  | https://decibel.fun/pages/myCokeGames/FurniFactory/
 PandaPang | Playable |   | https://andkon.com/arcade/obstacles/pandapang/
 Blackstreet Pinball | Playable |   | http://dantowitz.com/Pinball/pinballOnShockwave.html
 LEGO RoboRiders | Playable |   | https://index.maskofdestiny.com/LEGO/gms/download/Roboriders/
-Melon Mayhem | Playable |   | https://web.archive.org/web/20000229222617id_/http://www.marioparty2.com/western_game.html
 Namedude Quests | Playable |  | https://namedudequests.net/mitzi/11.php
 Junkbot | Playable |  |  https://web.archive.org/web/20020803205407/http://www.lego.com:80/build/junkbot/junkbot.asp?x=x&login=0
 Junkbot Undercover | Playable |  |  https://web.archive.org/web/20020802103838/http://www.lego.com/build/junkbot2/junkbot2.asp?x=x&login=0
