@@ -8,17 +8,17 @@ for the movie to start, then open the console and call them.
 
 ## Where they're accessible
 
-The commands are wired up by [src/vm/callbacks.ts](../src/vm/callbacks.ts)
-and [src/components/VMProvider.tsx](../src/components/VMProvider.tsx) at
+The commands are wired up by [src/vm/callbacks.ts](../../blob/main/src/vm/callbacks.ts)
+and [src/components/VMProvider.tsx](../../blob/main/src/components/VMProvider.tsx) at
 VM-init time, so they're available in **every context that mounts
 `VMProvider`**:
 
 | Context | Available? | How to open the console |
 |---|---|---|
-| **Dev environment** (`npm start`, the React app at [src/App.tsx](../src/App.tsx)) | ✅ | Browser DevTools (F12) |
-| **Polyfill** (standalone bundle from [polyfill/src/core.tsx](../polyfill/src/core.tsx)) | ✅ | Browser DevTools (F12) on the host page |
+| **Dev environment** (`npm start`, the React app at [src/App.tsx](../../blob/main/src/App.tsx)) | ✅ | Browser DevTools (F12) |
+| **Polyfill** (standalone bundle from [polyfill/src/core.tsx](../../blob/main/polyfill/src/core.tsx)) | ✅ | Browser DevTools (F12) on the host page |
 | **Electron** (desktop app) | ✅ | View → Toggle DevTools, or Ctrl+Shift+I |
-| **Chrome / Firefox extension** ([extension/src/content-script.tsx](../extension/src/content-script.tsx)) | ✅ | DevTools on the page where the extension is replacing Director content. The commands live on the **page's** `window`, not the extension's isolated world — so use the regular page console (the dropdown should say "top" / the page origin, not "Extension"). |
+| **Chrome / Firefox extension** ([extension/src/content-script.tsx](../../blob/main/extension/src/content-script.tsx)) | ✅ | DevTools on the page where the extension is replacing Director content. The commands live on the **page's** `window`, not the extension's isolated world — so use the regular page console (the dropdown should say "top" / the page origin, not "Extension"). |
 
 The five console commands are read-only and have no production-only
 guard — they're attached unconditionally during VM init. Calling them
@@ -205,8 +205,8 @@ see the bitmaps inside.
 ## Notes
 
 - These commands are **dev-only**: they're attached to `window` /
-  `window.__vm` in [src/vm/callbacks.ts](../src/vm/callbacks.ts) and
-  [src/components/VMProvider.tsx](../src/components/VMProvider.tsx)
+  `window.__vm` in [src/vm/callbacks.ts](../../blob/main/src/vm/callbacks.ts) and
+  [src/components/VMProvider.tsx](../../blob/main/src/components/VMProvider.tsx)
   during VM initialisation. They are not part of the public Lingo /
   scripting API.
 - All five commands are read-only: they don't mutate movie state.
@@ -215,4 +215,4 @@ see the bitmaps inside.
   error if `parsed_scene` is missing.
 - For page-level configuration of the polyfill (Flash socket proxy,
   fetch rewrites, click-to-play, manual init), see the
-  **[Polyfill / Embedding](Polyfill-Embedding.md)** wiki page.
+  **[Polyfill / Embedding](../Polyfill---Embedding)** wiki page.
