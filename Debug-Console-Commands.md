@@ -1,5 +1,3 @@
-# Debug Console Commands
-
 dirplayer-rs exposes a handful of helper functions on `window` (and on the
 `__vm` wasm module bridge) that you can call from the browser DevTools
 console while a movie is loaded. They're useful for inspecting filmloop
