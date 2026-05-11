@@ -1,5 +1,3 @@
-# Multiuser Xtra
-
 DirPlayer implements Director's Multiuser Xtra (MUS Xtra) as a WebSocket bridge. Movies that use `connectToNetServer` / `sendNetMessage` / `getNetMessage` work without modification — the Xtra maps the original TCP socket protocol onto a WebSocket connection you provide.
 
 ## How it works
