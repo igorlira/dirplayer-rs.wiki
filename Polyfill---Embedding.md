@@ -8,10 +8,32 @@ touching the host site's HTML.
 
 This page documents:
 
+- Quick start
 - The script-tag attributes you can put on the polyfill
 - The `window.DirPlayer` API
 - The `window.__dirplayerFlashConfig` config object
 - How element detection works
+- Accessing params from Lingo
+- Gestures
+
+---
+
+## Quick start
+
+Add the polyfill script to your page, then use `<embed>` or `<object>` as you normally would:
+
+```html
+<script src="/path/to/dirplayer-polyfill.js"></script>
+
+<embed
+  src="/movies/game.dcr"
+  type="application/x-director"
+  width="640"
+  height="480"
+/>
+```
+
+The polyfill auto-initializes on page load. It detects Director embeds by MIME type (`application/x-director`, `application/x-shockwave-director`) and file extension (`.dcr`, `.dxr`, `.dir`).
 
 ---
 
@@ -245,6 +267,29 @@ window.DirPlayer.configureFlash({
 });
 ```
 
+To configure Flash before auto-init fires, call `configureFlash()` before the polyfill loads, or use `data-manual-init` and call it before `window.DirPlayer.init()`:
+
+```html
+<script src="/polyfill/dirplayer-polyfill.js" data-manual-init></script>
+<script>
+  window.DirPlayer.configureFlash({
+    disableFlash: false,
+    socketProxy: [
+      { host: "game.example.com", port: 1626, proxyUrl: "wss://proxy.example.com/mus" }
+    ],
+    fetchRewriteRules: [
+      {
+        pathPrefix: "/gateway/",
+        targetHost: "api.example.com",
+        targetPort: "443",
+        targetProtocol: "https:"
+      }
+    ]
+  });
+  window.DirPlayer.init();
+</script>
+```
+
 ---
 
 ## `window.__dirplayerFlashConfig`
@@ -368,22 +413,80 @@ The polyfill replaces two markup patterns:
 
 ### `<embed>`
 
-Any `<embed>` whose `src` (or `data-src`) ends in `.dcr` is replaced.
-Width and height come from the element's `width`/`height` attributes.
+```html
+<embed
+  src="/movies/game.dcr"
+  type="application/x-director"
+  width="640"
+  height="480"
+  sw1="paramValue"
+  sw2="anotherValue"
+  data-enable-gestures
+/>
+```
+
+Any `<embed>` whose `src` (or `data-src`) ends in `.dcr`, `.dxr`, or `.dir`, or whose `type` is `application/x-director` or `application/x-shockwave-director`, is replaced. Width and height come from the element's `width`/`height` attributes.
 
 When the `<embed>` is wrapped inside an `<object>` (the classic IE/
 Netscape fallback pattern), the *parent* `<object>` is replaced
 instead, and width/height fall back to the `<object>` if the `<embed>`
 doesn't set them.
 
+#### `<embed>` attribute reference
+
+| Attribute | Description |
+|-----------|-------------|
+| `src` | URL of the Director movie. Also accepted as `data-src` (useful when the browser would otherwise try to load the plugin). |
+| `type` | MIME type. Use `application/x-director` or `application/x-shockwave-director`. |
+| `width`, `height` | Dimensions of the player. Numeric values are interpreted as pixels. |
+| `sw1` … `sw30` | External parameters passed to the movie (Director's classic `externalParamValue()` API). Numbered consecutively from 1; the loop stops at the first missing number. |
+| `data-sw-<name>` | Named external parameter. For example, `data-sw-mode="game"` makes `externalParamValue("mode")` return `"game"`. These are merged with `sw1`…`sw30`. |
+| `data-enable-gestures` | Enable pan/zoom gestures (see [Gestures](#gestures)). |
+
 ### `<object>`
 
-Any `<object>` that satisfies one of:
-- `classid="clsid:166B1BCA-3F9C-11CF-8075-444553540000"` (Director
-  ActiveX class id, case-insensitive)
-- has a `<param name="src">` (case-insensitive) that ends in `.dcr`
+```html
+<object
+  classid="clsid:166B1BCA-3F9C-11CF-8075-444553540000"
+  type="application/x-director"
+  width="640"
+  height="480"
+  data-enable-gestures
+>
+  <param name="src" value="/movies/game.dcr" />
+  <param name="sw1" value="paramValue" />
+  <param name="sw2" value="anotherValue" />
+  <param name="enableGestures" value="true" />
+  <!-- Fallback for non-plugin browsers -->
+  <embed src="/movies/game.dcr" type="application/x-director"
+         width="640" height="480" />
+</object>
+```
 
-is replaced. Its `<param name="src">` is used as the movie URL.
+Detection fires on any `<object>` that satisfies one of:
+
+- `classid="clsid:166B1BCA-3F9C-11CF-8075-444553540000"` (Shockwave Director, case-insensitive)
+- `classid="clsid:7FD1D18D-7787-11D2-B3F7-00600832B7C6"` (Director 7+)
+- `type="application/x-director"` or `type="application/x-shockwave-director"`
+- A `<param name="src">` value with a `.dcr`, `.dxr`, or `.dir` extension
+
+#### `<param>` reference
+
+| `name` | Description |
+|--------|-------------|
+| `src` | URL of the movie (case-insensitive). |
+| `sw1` … `sw30` | External parameters (same semantics as `<embed>`). |
+| `enableGestures` | Set to `"true"` to enable pan/zoom gestures. |
+
+You can also put `data-sw-<name>` attributes directly on the `<object>` element to pass named external params, just like with `<embed>`.
+
+### Nested `<embed>` inside `<object>`
+
+The classic cross-browser pattern nests an `<embed>` inside an `<object>`. DirPlayer handles this correctly:
+
+- When a matching `<embed>` is found inside an `<object>`, the entire `<object>` is replaced (not just the `<embed>`).
+- Width and height from the `<object>` take precedence over those on the inner `<embed>`.
+- `data-enable-gestures` on the `<object>` is inherited by the inner `<embed>`.
 
 ### External params
 
@@ -391,6 +494,53 @@ Both `<embed>` and `<object>` are scanned for `sw1`–`sw30` attributes
 / params. These are forwarded as **external parameters** to the movie
 (Lingo's `the externalParamName` / `the externalParamValue`). This
 matches the original Shockwave plugin's external-param convention.
+
+---
+
+## Accessing params from Lingo
+
+External params appear in Director's standard API:
+
+```lingo
+-- Number of params passed by the host page
+put externalParamCount()
+
+-- Get the name of param at 1-based index
+put externalParamName(1)   -- "sw1", or custom name
+
+-- Get value by name (case-insensitive) or 1-based index
+put externalParamValue("sw1")
+put externalParamValue(1)
+```
+
+Named params (`data-sw-*` / `<param>` with arbitrary names) are accessible by their exact names. The `sw1`…`sw30` shorthand params use `"sw1"`, `"sw2"`, … as their keys.
+
+### Reserved param names
+
+DirPlayer reads these params itself; they are also visible to Lingo via `externalParamValue()`:
+
+| Param | Description |
+|-------|-------------|
+| `_moviePath` | Overrides the movie label used for `gotoMovie` and similar navigation. |
+| `_runMode` | Affects how `gotoMovie` resolves relative movie paths. |
+| `multiuser_websocket_path` | Path suffix appended to the WebSocket URL for Multiuser connections (see [Multiuser](multiuser.md)). |
+| `multiuser_websocket_ssl` | Force SSL for Multiuser WebSocket connections (`"true"` / `"1"`, see [Multiuser](multiuser.md)). |
+
+---
+
+## Gestures
+
+When `data-enable-gestures` is present on the `<embed>` or `<object>` element (or `enableGestures="true"` in a `<param>`), the player gains pan and zoom capabilities:
+
+| Interaction | Action |
+|-------------|--------|
+| Trackpad pinch | Zoom in/out, anchored at the pinch centroid |
+| Trackpad two-finger drag | Pan the stage |
+| Middle mouse button drag | Pan the stage |
+| Pan toggle button (overlay) | Lock into single-finger/mouse pan mode |
+| Minimap (overlay) | Shows current viewport position; drag to navigate |
+
+The pan/zoom state is maintained independently of the movie's own coordinate system. The stage is auto-centered at its natural size until the user deliberately pans or zooms, after which the position is sticky.
 
 ---
 
