@@ -20,10 +20,12 @@ VM-init time, so they're available in **every context that mounts
 | **Electron** (desktop app) | ✅ | View → Toggle DevTools, or Ctrl+Shift+I |
 | **Chrome / Firefox extension** ([extension/src/content-script.tsx](../../blob/main/extension/src/content-script.tsx)) | ✅ | DevTools on the page where the extension is replacing Director content. The commands live on the **page's** `window`, not the extension's isolated world — so use the regular page console (the dropdown should say "top" / the page origin, not "Extension"). |
 
-The five console commands are read-only and have no production-only
-guard — they're attached unconditionally during VM init. Calling them
-on a page where dirplayer-rs hasn't initialised yet (no movie loaded)
-will return `undefined` or throw.
+The commands below are read-only (with the exception of
+`dirplayer_flashInstances`, which exposes mutable Ruffle player
+references — read-only by convention, but you _can_ poke them) and
+have no production-only guard. They're attached unconditionally during
+VM init. Calling them on a page where dirplayer-rs hasn't initialised
+yet (no movie loaded) will return `undefined` or throw.
 
 ---
 
@@ -202,6 +204,61 @@ see the bitmaps inside.
 
 ---
 
+## `dirplayer_flashInstances`
+
+The live per-sprite map of Flash (Ruffle) instances, exposed on `window`
+by [src/services/flashPlayerManager.ts](../../blob/main/src/services/flashPlayerManager.ts)
+during `initFlashBridge()`. Each entry pairs a sprite number with its
+dedicated Ruffle player, the hidden DOM container, the captured canvas,
+and the SWF source `(castLib, castMember)`.
+
+**How to call:**
+```js
+dirplayer_flashInstances              // the Map
+[...dirplayer_flashInstances.keys()]  // list of sprite keys
+dirplayer_flashInstances.get("17")    // inspect sprite 17's instance
+```
+
+**What you get:**
+A `Map<string, FlashInstance>` keyed by the sprite-number string. Each
+`FlashInstance` carries:
+
+| Field | Type | Meaning |
+|---|---|---|
+| `spriteNum` | number | Director sprite channel hosting this Flash |
+| `castLib` / `castMember` | number | Source SWF cast member (diagnostics + cleanup) |
+| `rufflePlayer` | element | Ruffle's `<player>` element (or stub in extension bridge mode) |
+| `bridgeId` | string \| null | Set when this instance is driven by the main-world bridge (extension) instead of directly |
+| `container` | `HTMLDivElement` | The hidden DOM div we hosted Ruffle inside |
+| `canvas` | `HTMLCanvasElement` \| null | The internal canvas Ruffle renders to, once init'd |
+| `width` / `height` | number | Initial sprite-rect dimensions used at load time |
+| `animFrameId` | number \| null | RAF id of the frame-capture loop |
+| `ready` | boolean | `false` until SWF init + 3s AS-init wait + queue-replay finish; queued ops wait for this |
+| `pausedAtStart` | boolean | Mirrors Director's `the pausedAtStart of member` |
+
+**Use it when:**
+- A Flash sprite isn't rendering — check if its instance exists and
+  has a `canvas` set
+- Verifying that multiple sprites sharing one Flash member each got
+  their own player (per-sprite refactor confirmation)
+- Inspecting `.rufflePlayer` directly to call `GetVariable`,
+  `CallFunction`, `IsPlaying`, etc. from DevTools without going
+  through dirplayer's Lingo bridge
+
+**Use cases (from DevTools):**
+```js
+// Compare playheads of three sprites sharing one Flash member
+[10,11,12].forEach(n => {
+  const inst = dirplayer_flashInstances.get(String(n));
+  console.log(`sprite ${n}: _currentframe=${inst?.rufflePlayer.GetVariable('/:_currentframe')}`);
+});
+
+// Force a frame on an already-playing instance
+dirplayer_flashInstances.get("17").rufflePlayer.GotoFrame(21, true);
+```
+
+---
+
 ## Notes
 
 - These commands are **dev-only**: they're attached to `window` /
@@ -209,7 +266,10 @@ see the bitmaps inside.
   [src/components/VMProvider.tsx](../../blob/main/src/components/VMProvider.tsx)
   during VM initialisation. They are not part of the public Lingo /
   scripting API.
-- All five commands are read-only: they don't mutate movie state.
+- Commands marked read-only don't mutate movie state.
+  `dirplayer_flashInstances` exposes Ruffle player references that
+  _can_ be mutated from the console (e.g. calling `GotoFrame` on a
+  player) — handy for debugging, but not part of the supported API.
 - For Shockwave3D commands, the member must already be parsed (i.e. the
   movie has touched it at least once). `exportW3dObj` will print an
   error if `parsed_scene` is missing.
