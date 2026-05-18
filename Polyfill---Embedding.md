@@ -521,10 +521,10 @@ DirPlayer reads these params itself; they are also visible to Lingo via `externa
 
 | Param | Description |
 |-------|-------------|
-| `_moviePath` | Overrides the movie label used for `gotoMovie` and similar navigation. |
-| `_runMode` | Affects how `gotoMovie` resolves relative movie paths. |
-| `multiuser_websocket_path` | Path suffix appended to the WebSocket URL for Multiuser connections (see [Multiuser](multiuser.md)). |
-| `multiuser_websocket_ssl` | Force SSL for Multiuser WebSocket connections (`"true"` / `"1"`, see [Multiuser](multiuser.md)). |
+| `_runMode` | Overrides the value of `runMode` (e.g. fake `"Projector"` or `"Author"` for movies that gate on the hosting environment). See [Movie Loading Parameters](../Movie-Loading-Parameters#_runmode). |
+| `_moviePath` | Overrides the value of `the moviePath` / `the movieName` — useful for movies that hard-check their host site. Label-only, no URL rewrite. See [Movie Loading Parameters](../Movie-Loading-Parameters#_moviepath). |
+| `multiuser_websocket_path` | Path suffix appended to the WebSocket URL for Multiuser connections (see [Multiuser](../Multiuser-Xtra)). |
+| `multiuser_websocket_ssl` | Force SSL for Multiuser WebSocket connections (`"true"` / `"1"`, see [Multiuser](../Multiuser-Xtra)). |
 
 ---
 
