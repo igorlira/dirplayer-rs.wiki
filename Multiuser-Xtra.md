@@ -36,7 +36,7 @@ The WebSocket URL is assembled from:
 
 ### External params
 
-Pass these as `<embed>` / `<object>` attributes (see [Embedding](embedding.md)):
+Pass these as `<embed>` / `<object>` attributes (see [Polyfill Embedding](../Polyfill---Embedding)):
 
 | Param | Type | Description |
 |-------|------|-------------|
