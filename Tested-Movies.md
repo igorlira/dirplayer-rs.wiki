@@ -10,6 +10,7 @@ Junkbot | Playable |  |  https://web.archive.org/web/20020803205407/http://www.l
 Junkbot Undercover | Playable |  |  https://web.archive.org/web/20020802103838/http://www.lego.com/build/junkbot2/junkbot2.asp?x=x&login=0
 LEGO Worldbuilder | Playable |  |  https://web.archive.org/web/20130726163126/http://cache.lego.com/eng/games/create/worldbuilder/worldbuilder_expansion.dcr
 LEGO Worldbuilder 2 | Playable |  |  https://web.archive.org/web/20130726163126/http://cache.lego.com/eng/games/create/worldbuilder/worldbuilder_expansion2.dcr
+LEGO SuperSonic RC | Partial |  | https://web.archive.org/web/20050111103701/http://cache.lego.com:80/eng/games/racers/supersonic/game.dcr
 Hot Wheels: Capture The Flag | Playable | | https://web.archive.org/web/20030427153115/http://www.hotwheels.com/kids/2001/games/captureflag/rw_flag.dcr
 Hot Wheels: Figure 8 Starter Set Collision Course | Playable | | https://web.archive.org/web/19981201182221fw_/http://www.hotwheels.com/speedcity/raceway/rw_fig8frame.html
 Mario Party 2: Nomiss | Playable |  | https://archive.org/details/nintendo-shockwave-webgames
@@ -22,11 +23,13 @@ Nintendo: Donkey Konk | Playable |  | https://archive.org/details/nintendo-shock
 Nintendo: Kremling Krunch | Playable |  | https://archive.org/details/nintendo-shockwave-webgames
 Nintendo: Camp Hyrule Fish Tails | Playable |  | https://archive.org/details/fish_20250602_202506
 Infestation | Playable | Has some wrong placed sprites | https://web.archive.org/web/20040409220201id_/http://dave-cole.com/infest/showinfest.htm
+X Files | Playable |  | https://www.minijuegos.es/j/3202/
+Coke Studios 2007 | Playable |  | https://decibel.fun
 Hobie in de Dierentuin | Partial | | 
 Mobiles Disco | Partial | | https://web.archive.org/web/20010510022454/http://www.sulake.com/mobiles/dcr_int_0519b_e/20000201_mobiles_disco.dcr
 Lumisota | Partial | | https://web.archive.org/web/20011207232510/http://www.sulake.com/lumisota/dcr18a/20000406_lumisota.dcr
 Hot Wheels: Road Rally Rumble | Partial | Script Error findPosNear| https://web.archive.org/web/19980524001420fw_/http://www.hotwheels.com/speedcity/raceway/sw/rw_londn.dcr
-X Files | Broken | Movie does not load | https://www.minijuegos.es/j/3202/
+Rasterwerks Phosphor | Partial |  | https://web.archive.org/web/20091106101951/http://www2.rasterwerks.com/game/phosphor/beta2.asp
 100’s Marios | Broken | Script Error | https://qubedstudios.rustedlogic.net/mario2100.html
 Splat | Broken | Script Error | https://web.archive.org/web/20080705061338id_/http://jellygames2.com/game.php?gname=splat
 Frog | Broken | Script Error | https://web.archive.org/web/20080203232105id_/http://jellygames2.com:80/game.php?gname=frog01
@@ -49,4 +52,3 @@ Heatwave Racing | Broken | Script Error | https://web.archive.org/web/2004092601
 Hot Wheels: X-V Racers Off-Road Challenge (Rocky Mountain Highway) | Broken | Script Error | https://web.archive.org/web/19991127231540fw_/http://hotwheels.com/speedcity/raceway/rw_xvmountainframe.html
 Hot Wheels: X-V Racers Off-Road Challenge (Swamp Stomp) | Broken | Script Error | https://web.archive.org/web/19991128042147fw_/http://hotwheels.com/speedcity/raceway/rw_xvswampframe.html
 Hot Wheels: X-V Racers Off-Road Challenge (Desert Drag Strip) | Broken | Script Error | https://web.archive.org/web/19991127163638fw_/http://hotwheels.com/speedcity/raceway/rw_xvdesertframe.html
-Phosphor | Broken | Script Error | https://web.archive.org/web/20091106101951/http://www2.rasterwerks.com/game/phosphor/beta2.asp
