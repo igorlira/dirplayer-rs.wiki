@@ -192,7 +192,9 @@ The registry is a name→URL map consulted by both triggers above. It has three 
 
 1. **`~/xtra-registry.json`** — committed defaults. Each host fetches this through its own host base.
 2. **`localStorage.dirplayer_xtra_registry`** — per-developer override (same shape).
-3. **Snake_case convention** — if neither source has an entry, the loader tries `~/<snake_case>.wasm` automatically. So `BobbaXtra` → `~/bobba_xtra.wasm`, `OpenURL` → `~/open_url.wasm`, `Multiusr` → `~/multiusr.wasm`. Drop a wasm matching the convention into the host's xtras directory and it just works.
+3. **Snake_case convention** — if neither source has an entry **and the lookup is from the on-demand path** (Lingo `new(xtra "...")` for an unknown name), the loader tries `~/<snake_case>.wasm` automatically. So `BobbaXtra` → `~/bobba_xtra.wasm`, `OpenURL` → `~/open_url.wasm`. Drop a wasm matching the convention into the host's xtras directory and it just works.
+
+   The convention is **not** consulted by the XTRl-driven eager path (`resolveAndLoadMovieXtras`). XTRl lists Director's built-in xtras (Multiusr, Font Xtra, Shockwave 3D Asset, INETURL, …) which the host handles natively — speculatively fetching every one of those as a wasm would 404 the lot on every movie load. The on-demand path runs only when Lingo *explicitly* asks for an xtra by name, so a convention-URL 404 there is a genuine "movie expected a plugin we don't have" signal.
 
 ### URL forms accepted as registry values
 
@@ -320,11 +322,28 @@ Vite's default `publicDir` copies `public/*` into `dist-extension/`, so the wasm
 
 ### E2E tests
 
-**Browser tests** ([.github/workflows/e2e.yml](../blob/main/.github/workflows/e2e.yml) → `browser` job) run `npm run build-xtras` before Playwright fires up the dev server. The wasms ship into `public/` from the submodules, and the existing dev VMProvider entry point handles `setXtraHostBase` + JSON load.
+**Browser tests** ([.github/workflows/e2e.yml](../blob/main/.github/workflows/e2e.yml) → `browser` job) run `npm run build-xtras` before Playwright fires up the dev server. The wasms ship into `public/` from the submodules. The runner uses an importmap-only ESM setup with a stub `dirplayer-js-api` that:
+
+- no-ops UI callbacks (`onMovieLoaded`, etc.) — the real bridge would delegate them to `vmCallbacks` which tests never register
+- **re-exports the full xtra-bridge surface from the real production bridge** so registry resolution, `loadExternalXtra(url)`, on-demand `new(xtra "...")` loads, and plugin handler dispatch all run the real code path
+
+`run-browser-tests.mjs` copies `dirplayer-js-api/index.js` into the runner dir as `dirplayer-js-api-real.js` next to the stub. The HTML template calls `setVmModule(wasm)` after `await init()` so plugin host calls (`dx_host_call`, `complete_external_xtra_load`) route back into the test wasm — the bridge's `require('vm-rust')` fallback doesn't exist in pure-ESM mode.
+
+#### Loading a plugin from a Rust e2e test
+
+```rust
+// Boot harness, point host base at where the runner serves wasms,
+// then load a plugin by URL:
+let harness = BrowserTestPlayer::new().await;
+harness.load_external_xtra("/bobba_xtra.wasm").await?;
+harness.load_movie("/some-habbo-movie.dcr").await;
+// Inside the movie's Lingo, `new(xtra "BobbaXtra")` now resolves
+// to the loaded plugin and returns an XtraInstance.
+```
+
+On-demand loading via the registry works the same way: call `setXtraRegistry({ ... })` before `load_movie` and Lingo's `new(xtra "Foo")` for a name in the registry will trigger an on-demand fetch. The snake_case convention fallback (`~/<snake>.wasm`) also fires from the real `onRequestXtraLoad` handler when the registry misses, so dropping `foo_xtra.wasm` into `public/` is enough for a test movie to find it without explicit registration.
 
 **Native tests** don't load wasms from disk — `cargo test` runs against in-memory `DirPlayer` instances without the JS bridge. If a test movie references `new(xtra "X")` natively, the lookup fails with a `ScriptError` and the test is responsible for either avoiding that path or using a stub. The browser-side flow is the only one that exercises actual plugin loading.
-
-The harness also exposes `BrowserTestPlayer::load_external_xtra(url)` for direct URL loading without going through the registry.
 
 ---
 
@@ -411,6 +430,35 @@ The console shows `[xtra] [bobba] generate_public_key: pub=... (len=...)` from t
 
 ---
 
+## DevTools helpers
+
+VMProvider exposes a small `dirplayer_*` namespace on `window` so you can drive plugin loading from the JS console without restarting the app. These are dev/Electron-only — set up by [src/vm/callbacks.ts](../blob/main/src/vm/callbacks.ts), so they don't exist when the polyfill or extension is the host.
+
+| Window global | Mirrors | Use it for |
+|---|---|---|
+| `dirplayer_loadExternalXtra(url)` | `loadExternalXtra` from the JS bridge | Force-load a wasm at an arbitrary URL right now |
+| `dirplayer_setXtraRegistry(map)` | `setXtraRegistry` | Merge entries into the in-memory registry without touching localStorage |
+| `dirplayer_getXtraRegistry()` | `getXtraRegistry` | Inspect what's currently mapped (normalized keys) |
+| `dirplayer_resolveAndLoadMovieXtras()` | `resolveAndLoadMovieXtras` | Re-run XTRl→registry resolution against the currently-loaded movie |
+
+```js
+// Load a wasm not declared by any movie:
+await dirplayer_loadExternalXtra('/bobba_xtra.wasm');
+
+// Add a per-session registry entry on top of xtra-registry.json:
+dirplayer_setXtraRegistry({ 'SomeXtra.x32': 'https://cdn.example.com/some.wasm' });
+
+// Inspect the merged registry (JSON + localStorage + ad-hoc additions):
+dirplayer_getXtraRegistry();
+
+// Force re-resolution after editing the registry mid-session:
+await dirplayer_resolveAndLoadMovieXtras();
+```
+
+The `dirplayer_` prefix groups them in DevTools autocomplete and keeps them from colliding with anything a movie or host page might already have on `window`.
+
+---
+
 ## Troubleshooting
 
 ### `Crypto_GeneratePublicKey()` returns `""`
@@ -471,9 +519,13 @@ Tests that don't touch `host_env::*` then link cleanly. Tests that do touch host
 | XTRl parser | [vm-rust/src/director/chunks/xtra_list.rs](../blob/main/vm-rust/src/director/chunks/xtra_list.rs) |
 | Build script | [scripts/build-xtras.mjs](../blob/main/scripts/build-xtras.mjs) |
 | Default registry | [public/xtra-registry.json](../blob/main/public/xtra-registry.json) |
+| DevTools `dirplayer_*` globals | [src/vm/callbacks.ts](../blob/main/src/vm/callbacks.ts) |
 | VMProvider entry | [src/components/VMProvider.tsx](../blob/main/src/components/VMProvider.tsx) |
 | Polyfill entry | [polyfill/src/standalone.tsx](../blob/main/polyfill/src/standalone.tsx) |
 | Extension entry | [extension/src/content-script.tsx](../blob/main/extension/src/content-script.tsx) |
 | Extension manifest | [extension/manifest.json](../blob/main/extension/manifest.json) |
+| E2E browser test stub | [vm-rust/tests/browser_templates/dirplayer-js-api.js](../blob/main/vm-rust/tests/browser_templates/dirplayer-js-api.js) |
+| E2E browser HTML template | [vm-rust/tests/browser_templates/index.template.html](../blob/main/vm-rust/tests/browser_templates/index.template.html) |
+| E2E browser runner script | [scripts/run-browser-tests.mjs](../blob/main/scripts/run-browser-tests.mjs) |
 | Rust CI | [.github/workflows/rust.yml](../blob/main/.github/workflows/rust.yml) |
 | E2E CI | [.github/workflows/e2e.yml](../blob/main/.github/workflows/e2e.yml) |
