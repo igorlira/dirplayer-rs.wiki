@@ -461,21 +461,6 @@ The `dirplayer_` prefix groups them in DevTools autocomplete and keeps them from
 
 ## Troubleshooting
 
-### `Crypto_GeneratePublicKey()` returns `""`
-
-Plugin built against an older SDK that used `Datum::String` as a byte container for `random_fill`. Rebuild the plugin against the current SDK (which uses `Datum::ByteArray`):
-
-```bash
-cd xtras/<plugin>
-git pull
-cd ../..
-npm run build-xtras
-```
-
-### `Xtra X is not registered` from `xtra("X")`
-
-You're on a build predating commit `f1e746a8` — `xtra("name")` used to validate eagerly, blocking the `new(xtra "...")` path from ever triggering on-demand load. Update to the on-demand-aware version of `vm-rust`.
-
 ### `loadExternalXtra: cannot resolve '~/...' — no host base set`
 
 Your host bootstrap didn't call `setXtraHostBase(...)` before `loadDefaultXtraRegistry()`. Check the entry point for your host:
