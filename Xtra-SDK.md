@@ -178,8 +178,6 @@ When the host loads a `.dcr`, the [XTRl chunk parser](../blob/main/vm-rust/src/d
 
 If a script does `new(xtra "BobbaXtra")` and the name **isn't yet registered**, the bytecode dispatcher in [vm-rust/src/player/xtra/manager.rs](../blob/main/vm-rust/src/player/xtra/manager.rs) parks on a `futures::oneshot` and asks JS to resolve the name. JS hits the registry → snake_case convention → `loadExternalXtra(url)` → calls back into `complete_external_xtra_load(name, success)`. The bytecode dispatcher resumes and retries the lookup.
 
-This is what makes Habbo Origins movies "just work" — they don't declare BobbaXtra in their XTRl chunk; they construct it at runtime, and the host loads the plugin on first reference.
-
 ### 3. Boot-time URL list (eager, always-loaded)
 
 `localStorage.dirplayer_external_xtras` (a JSON array of URLs) — the dev UI's "load these wasms at boot regardless of any movie" knob. Useful for plugins you're actively developing.
