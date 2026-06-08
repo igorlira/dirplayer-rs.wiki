@@ -25,6 +25,7 @@ Nintendo: Camp Hyrule Fish Tails | Playable |  | https://archive.org/details/fis
 Infestation | Playable | Has some wrong placed sprites | https://web.archive.org/web/20040409220201id_/http://dave-cole.com/infest/showinfest.htm
 X Files | Playable |  | https://www.minijuegos.es/j/3202/
 Coke Studios 2007 | Playable |  | https://decibel.fun
+Netbaby: 15-Love | Playable |  | https://www.netbabyworld.com/15love/
 Hobie in de Dierentuin | Partial | | 
 Mobiles Disco | Partial | | https://web.archive.org/web/20010510022454/http://www.sulake.com/mobiles/dcr_int_0519b_e/20000201_mobiles_disco.dcr
 Lumisota | Partial | | https://web.archive.org/web/20011207232510/http://www.sulake.com/lumisota/dcr18a/20000406_lumisota.dcr
