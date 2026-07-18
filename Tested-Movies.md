@@ -33,6 +33,22 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | Netbaby: 15-Love | 2D | ✅ | | [Open](https://www.netbabyworld.com/15love/) |
 | Arthur: Story Scramble | 2D, Flash | | | [Open](http://web.archive.org/web/20080318094239/http://pbskids.org/arthur/games/storyscramble/scramble.html) |
 | Spineworld: Registration | 2D | | | [Open](https://spineworld.uk/register) |
+| Miniclip: Pengapop | 2D, Flash | | | [Open](https://ooooooooo.ooo/?id=4797f6fb-ad05-4734-a0b8-e194f4bbb02f) |
+| Cartoon Network: Courage the Cowardly Dog in "Bogey Nights" | 2D, Flash | | | [Open](https://ooooooooo.ooo/?id=f1104435-84f1-4042-bc46-ca7d9766e4dc) |
+| Cartoon Network: Ed, Edd n Eddy in Kart Attack! | 2D, Flash | | | [Open](https://ooooooooo.ooo/?id=f56c7915-0417-fba0-89fe-510c273400b6) |
+| Cartoon Network: Cartoon Cartoon Summer Resort Episode 1: Pool Problems | 2D | | | [Open](https://ooooooooo.ooo/?id=94b28c64-8e59-40dd-baa3-6a2811fba368) |
+| Cartoon Network: Dexter MixMaster | 2D | | | [Open](https://ooooooooo.ooo/?id=c81a8fda-22c6-ed7b-c7cb-d7886c66bd51) |
+| Cartoon Network: Trick or Treat - Beat | 2D | | | [Open](http://web.archive.org/web/20050208002316/http://www.cartoonnetwork.com/games/adventure/cc/trickortreatbeat/) |
+| Pepworks: Leo's Great Day II | 3D, Groove3D, Flash | | | [Open](http://web.archive.org/web/20020805154057/http://www.pepworks.com/leo3d/) |
+| WONKA: SweeTarts 3D Game | 3D | | | [Open](https://ooooooooo.ooo/?id=b037ca1c-f209-4eb0-9a76-beeee980caec) |
+| Nickelodeon: SpongeBob SquarePants in Jellyfishin' | 2D | | | [Open](https://ooooooooo.ooo/?id=cc43d82b-f5c0-4d7c-b383-b72e48e5ff51) |
+| Fetchfido Games: 3D Pacman | 3D | | | [Open](https://ooooooooo.ooo/?id=f1a14972-4a14-e6db-270d-dadb64c8d17f) |
+| IMIGEA: 3D Estate | 3D | | | [Open](https://ooooooooo.ooo/?id=720c0068-3203-4b50-9a3c-72a9ef701668) |
+| Mindray: Tetris | 2D | | | [Open](http://www.mindray.se/tetris/) |
+| JellyGames: Frogs | 3D, Flash | | | [Open](https://web.archive.org/web/20080203232105/http://jellygames2.com:80/game.php?gname=frog01) |
+| JellyGames: Splat | 3D, Flash | | | [Open](https://web.archive.org/web/20080705061338id_/http://jellygames2.com/game.php?gname=splat) |
+| Shockrave: Hackey | 2D | | | [Open](https://ooooooooo.ooo/?id=62872393-4bc7-4da8-8748-06a281f092ce) |
+| Hot Wheels: Road Rally Rumble | 2D | | | [Open](http://web.archive.org/web/20000307222232/http://www.hotwheels.com:80/speedcity/raceway/rw_rrrframe.html) |
 
 ## Partial
 
@@ -42,27 +58,44 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | Hobie in de Dierentuin | 2D | | | |
 | Mobiles Disco | 2D | ✅ | | [Open](https://web.archive.org/web/20010510022454/http://www.sulake.com/mobiles/dcr_int_0519b_e/20000201_mobiles_disco.dcr) |
 | Lumisota | 2D | ✅ | | [Open](https://web.archive.org/web/20011207232510/http://www.sulake.com/lumisota/dcr18a/20000406_lumisota.dcr) |
-| Hot Wheels: Road Rally Rumble | 2D | | Script error: findPosNear | [Open](https://web.archive.org/web/19980524001420fw_/http://www.hotwheels.com/speedcity/raceway/sw/rw_londn.dcr) |
 | Rasterwerks Phosphor | 3D | | | [Open](https://web.archive.org/web/20091106101951/http://www2.rasterwerks.com/game/phosphor/beta2.asp) |
+| Miniclip: FFX Runner (On The Run) | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=2db87827-c3aa-4c49-86e5-2a650376fb88) |
+| Gorillaz: Final Drive | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=2ceb9b3d-f70e-4dc5-a956-c39dc2bd564c) |
+| Neopets: Hannah and the Pirate Cave | 2D, Flash | | | [Open](https://www.neopets.com/games/dgs/play_shockwave.phtml?va=&game_id=349&nc_referer=&age=1&hiscore=&sp=0&questionSet=&r=8809268&&width=600&height=440&quality=high) |
+| Qubed Studios: 100's Marios (SMB RPG) | 2D | | | [Open](https://qubedstudios.rustedlogic.net/mario2100.html) |
+| Y8: Virtual 3D City | 3D | | | [Open](https://ooooooooo.ooo/?id=c7eb0a1c-bdcf-4b00-9820-f279a093996e) |
+| Havok Demo: Remote Control Car | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=c7eb0a1c-bdcf-4b00-9820-f279a093996e) |
+| Havok Demo: Warehouse | 3D, Havok | | | [Open](https://www.maths.tcd.ie/~bricklem/DigiHub/demos/demo-warehouse2.html) |
+| Havok Demo: Properties | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=8bea6ff9-5a62-4d10-961d-46f69323f344) |
+| Havok Demo: Spings and Things | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=6675da7f-e1bf-49a6-a3f1-e5b3f415e56e) |
+| Havok Demo: AddAndRemove | 3D, Havok | | | [Open](https://www.deansdirectortutorials.com/3D/HavokDeveloperSite/demos/demo-addandremove2.html) |
+| Intel IFX Demo: MrmLod | 3D | ✅ | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
+| Intel IFX Demo: Dummy | 3D | ✅ | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
+| Intel IFX Demo: Box Pusher | 3D | ✅ | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
+| Intel IFX Demo: 3D Text | 3D | ✅ | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
+| Intel IFX Demo: Bottle Rocket | 3D | ✅ | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
+| Intel IFX Demo: Do Not Push | 3D | ✅ | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
+| Intel IFX Demo: Faucet | 3D | ✅ | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
+| Intel IFX Demo: Solar System | 3D | | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
+| Intel IFX Demo: Web Banner | 3D | | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
+| Pepworks: Bio Boxing | 3D, Groove3D, Flash | | | [Open](https://ooooooooo.ooo/?id=ca5c2ff1-9a74-449c-944f-129b73119969&path=3dgroove%2Fbox%2Fbox0.dcr) |
+| Nickelodeon: Hey Arnold! Runaway Bus | 3D, Groove3D | | | [Open](https://ooooooooo.ooo/?id=6d4a30c6-95e5-4777-9fa1-ec7ec3cc2928) |
+
+
+
 
 ## Broken
 
 | Movie | Type | Test | Comments | Open |
 | :-- | :-- | :--: | :-- | :-- |
-| 100’s Marios | 2D | | Script error | [Open](https://qubedstudios.rustedlogic.net/mario2100.html) |
-| Splat | 3D | | Script error | [Open](https://web.archive.org/web/20080705061338id_/http://jellygames2.com/game.php?gname=splat) |
-| Frog | 3D, Flash | | Script error | [Open](https://web.archive.org/web/20080203232105id_/http://jellygames2.com:80/game.php?gname=frog01) |
-| Tetris | 2D | | Script error | [Open](http://www.mindray.se/tetris/) |
-| Neopets (game 349) | 2D, Flash | | Script error | [Open](https://www.neopets.com/games/dgs/play_shockwave.phtml?va=&game_id=349&nc_referer=&age=1&hiscore=&sp=0&questionSet=&r=8809268&&width=600&height=440&quality=high) |
 | Neopets (game 356) | 3D, Flash | | Script error | [Open](https://www.neopets.com/games/dgs/play_shockwave.phtml?va=&game_id=356&nc_referer=&age=1&hiscore=&sp=0&questionSet=&r=4116544&&width=480&height=460&quality=high) |
 | Neopets (game 386) | 2D, Flash | | Error decoding score data | [Open](https://www.neopets.com/games/dgs/play_shockwave.phtml?va=&game_id=386&nc_referer=&age=1&hiscore=&sp=0&questionSet=&r=3530913&&width=600&height=456&quality=high) |
 | NabiscoWorld Mini-Golf | 2D | | Script error | [Open](https://web.archive.org/web/20020802065721/http://www.nabiscoworld.com/games/nw_shock_nwmg.htm) |
 | NabiscoWorld CandyStand Mini-Golf | 2D | | Script error | [Open](https://web.archive.org/web/20060128114250/http://www.candystand.com/play.do?id=17857) |
 | NabiscoWorld Mini Mini-Golf | 2D | | Script error | [Open](https://web.archive.org/web/20020802065224/http://www.nabiscoworld.com/games/nw_shock_nwmm.htm) |
-| On The Run | 3D, Havok | | Script error | [Open](https://web.archive.org/web/20060813140259/http://www.miniclip.com/games/on-the-run/en/) |
 | Motocross Fever | 3D, Flash | | Script error | [Open](https://web.archive.org/web/20060812015517/http://www.miniclip.com/games/motocross-fever/en/) |
 | Snowboard Madness | 3D, Havok, Flash | | Script error | [Open](https://web.archive.org/web/20070101065802/http://www.miniclip.com/games/snowboard-madness/en/) |
-| Jet Ski | 3D, Flash| | Script error | [Open](https://web.archive.org/web/20070101060622/http://www.miniclip.com/games/jet-ski/en/) |
+| Jet Ski | 3D, Flash | | Script error | [Open](https://web.archive.org/web/20070101060622/http://www.miniclip.com/games/jet-ski/en/) |
 | Power Boat | 3D, Havok, Flash | | Script error | [Open](https://web.archive.org/web/20070101155838/http://www.miniclip.com/games/power-boat/en/) |
 | Snowball Warfare | 3D, Flash | | Script error | [Open](https://web.archive.org/web/20070101163434/http://www.miniclip.com/games/snowball-warfare/en/) |
 | World Cup Soccer | 3D, Flash | | Script error | [Open](https://web.archive.org/web/20060719113152/http://www.miniclip.com/games/world-cup-soccer/en/) |
