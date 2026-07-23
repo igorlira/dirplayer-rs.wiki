@@ -31,15 +31,15 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | X Files | 2D | ✅ | | [Open](https://www.minijuegos.es/j/3202/) |
 | Coke Studios 2007 | 2D, 3D, Flash | | | [Open](https://decibel.fun) |
 | Netbaby: 15-Love | 2D | ✅ | | [Open](https://www.netbabyworld.com/15love/) |
-| Arthur: Story Scramble | 2D, Flash | | | [Open](http://web.archive.org/web/20080318094239/http://pbskids.org/arthur/games/storyscramble/scramble.html) |
+| Arthur: Story Scramble | 2D, Flash | | | [Open](https://web.archive.org/web/20080318094239/http://pbskids.org/arthur/games/storyscramble/scramble.html) |
 | Spineworld: Registration | 2D | | | [Open](https://spineworld.uk/register) |
 | Miniclip: Pengapop | 2D, Flash | | | [Open](https://ooooooooo.ooo/?id=4797f6fb-ad05-4734-a0b8-e194f4bbb02f) |
 | Cartoon Network: Courage the Cowardly Dog in "Bogey Nights" | 2D, Flash | | | [Open](https://ooooooooo.ooo/?id=f1104435-84f1-4042-bc46-ca7d9766e4dc) |
 | Cartoon Network: Ed, Edd n Eddy in Kart Attack! | 2D, Flash | | | [Open](https://ooooooooo.ooo/?id=f56c7915-0417-fba0-89fe-510c273400b6) |
 | Cartoon Network: Cartoon Cartoon Summer Resort Episode 1: Pool Problems | 2D | | | [Open](https://ooooooooo.ooo/?id=94b28c64-8e59-40dd-baa3-6a2811fba368) |
 | Cartoon Network: Dexter MixMaster | 2D | | | [Open](https://ooooooooo.ooo/?id=c81a8fda-22c6-ed7b-c7cb-d7886c66bd51) |
-| Cartoon Network: Trick or Treat - Beat | 2D | | | [Open](http://web.archive.org/web/20050208002316/http://www.cartoonnetwork.com/games/adventure/cc/trickortreatbeat/) |
-| Pepworks: Leo's Great Day II | 3D, Groove3D, Flash | | | [Open](http://web.archive.org/web/20020805154057/http://www.pepworks.com/leo3d/) |
+| Cartoon Network: Trick or Treat - Beat | 2D | | | [Open](https://web.archive.org/web/20050208002316/http://www.cartoonnetwork.com/games/adventure/cc/trickortreatbeat/) |
+| Pepworks: Leo's Great Day II | 3D, Groove3D, Flash | | | [Open](https://web.archive.org/web/20020805154057/http://www.pepworks.com/leo3d/) |
 | WONKA: SweeTarts 3D Game | 3D | | | [Open](https://ooooooooo.ooo/?id=b037ca1c-f209-4eb0-9a76-beeee980caec) |
 | Nickelodeon: SpongeBob SquarePants in Jellyfishin' | 2D | | | [Open](https://ooooooooo.ooo/?id=cc43d82b-f5c0-4d7c-b383-b72e48e5ff51) |
 | Fetchfido Games: 3D Pacman | 3D | | | [Open](https://ooooooooo.ooo/?id=f1a14972-4a14-e6db-270d-dadb64c8d17f) |
@@ -48,7 +48,7 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | JellyGames: Frogs | 3D, Flash | | | [Open](https://web.archive.org/web/20080203232105/http://jellygames2.com:80/game.php?gname=frog01) |
 | JellyGames: Splat | 3D, Flash | | | [Open](https://web.archive.org/web/20080705061338id_/http://jellygames2.com/game.php?gname=splat) |
 | Shockrave: Hackey | 2D | | | [Open](https://ooooooooo.ooo/?id=62872393-4bc7-4da8-8748-06a281f092ce) |
-| Hot Wheels: Road Rally Rumble | 2D | | | [Open](http://web.archive.org/web/20000307222232/http://www.hotwheels.com:80/speedcity/raceway/rw_rrrframe.html) |
+| Hot Wheels: Road Rally Rumble | 2D | | | [Open](https://web.archive.org/web/20000307222232/http://www.hotwheels.com:80/speedcity/raceway/rw_rrrframe.html) |
 
 ## Partial
 
