@@ -49,6 +49,10 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | JellyGames: Splat | 3D, Flash | | | [Open](https://web.archive.org/web/20080705061338id_/http://jellygames2.com/game.php?gname=splat) |
 | Shockrave: Hackey | 2D | | | [Open](https://ooooooooo.ooo/?id=62872393-4bc7-4da8-8748-06a281f092ce) |
 | Hot Wheels: Road Rally Rumble | 2D | | | [Open](https://web.archive.org/web/20000307222232/http://www.hotwheels.com:80/speedcity/raceway/rw_rrrframe.html) |
+| Nickelodeon: Dora the Explorer: Backpack Adventure | 3D, Groove3D | | | [Open](https://ooooooooo.ooo/?id=0cc0f100-d457-00e6-b22d-429ee407fd8c) |
+| Nintendo: Mario's Memory Madness | 2D | | | [Open](https://ooooooooo.ooo/?id=2ce4c45e-c481-4f5a-ae7f-bc69b9d3e5e3) |
+| Nintendo: Wario's Whack Attack | 2D | | | [Open](https://ooooooooo.ooo/?id=5d22e5c5-c2b6-437f-89dd-d6cfac5008a0) |
+| Nickelodeon: Dora the Explorer: Dora's 3D Soccer | 3D, Groove3D, Flash | | | [Open](https://ooooooooo.ooo/?id=1814eb27-7663-eea2-e702-8d9a12a0334a) |
 
 ## Partial
 
@@ -60,7 +64,7 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | Lumisota | 2D | ✅ | | [Open](https://web.archive.org/web/20011207232510/http://www.sulake.com/lumisota/dcr18a/20000406_lumisota.dcr) |
 | Rasterwerks Phosphor | 3D | | | [Open](https://web.archive.org/web/20091106101951/http://www2.rasterwerks.com/game/phosphor/beta2.asp) |
 | Miniclip: FFX Runner (On The Run) | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=2db87827-c3aa-4c49-86e5-2a650376fb88) |
-| Gorillaz: Final Drive | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=2ceb9b3d-f70e-4dc5-a956-c39dc2bd564c) |
+| Gorillaz: Final Drive | 3D, Havok | ✅ | | [Open](https://ooooooooo.ooo/?id=2ceb9b3d-f70e-4dc5-a956-c39dc2bd564c) |
 | Neopets: Hannah and the Pirate Cave | 2D, Flash | | | [Open](https://www.neopets.com/games/dgs/play_shockwave.phtml?va=&game_id=349&nc_referer=&age=1&hiscore=&sp=0&questionSet=&r=8809268&&width=600&height=440&quality=high) |
 | Qubed Studios: 100's Marios (SMB RPG) | 2D | | | [Open](https://qubedstudios.rustedlogic.net/mario2100.html) |
 | Y8: Virtual 3D City | 3D | | | [Open](https://ooooooooo.ooo/?id=c7eb0a1c-bdcf-4b00-9820-f279a093996e) |
@@ -80,9 +84,8 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | Intel IFX Demo: Web Banner | 3D | | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
 | Pepworks: Bio Boxing | 3D, Groove3D, Flash | | | [Open](https://ooooooooo.ooo/?id=ca5c2ff1-9a74-449c-944f-129b73119969&path=3dgroove%2Fbox%2Fbox0.dcr) |
 | Nickelodeon: Hey Arnold! Runaway Bus | 3D, Groove3D | | | [Open](https://ooooooooo.ooo/?id=6d4a30c6-95e5-4777-9fa1-ec7ec3cc2928) |
-
-
-
+| Miniclip: Age of Speed | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=53087736-569b-4f5b-929b-3717a8ce740d) |
+| Shockwave.com: Unicraft | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=e00f0394-2c96-4203-83ac-ca4a2736ea76) |
 
 ## Broken
 
