@@ -39,7 +39,7 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | Cartoon Network: Cartoon Cartoon Summer Resort Episode 1: Pool Problems | 2D | | | [Open](https://ooooooooo.ooo/?id=94b28c64-8e59-40dd-baa3-6a2811fba368) |
 | Cartoon Network: Dexter MixMaster | 2D | | | [Open](https://ooooooooo.ooo/?id=c81a8fda-22c6-ed7b-c7cb-d7886c66bd51) |
 | Cartoon Network: Trick or Treat - Beat | 2D | | | [Open](https://web.archive.org/web/20050208002316/http://www.cartoonnetwork.com/games/adventure/cc/trickortreatbeat/) |
-| Pepworks: Leo's Great Day II | 3D, Groove3D, Flash | | | [Open](https://web.archive.org/web/20020805154057/http://www.pepworks.com/leo3d/) |
+| Pepworks: Leo's Great Day II | 3D, Groove3D, Flash | | | [Open](https://ooooooooo.ooo/?id=ae8b828b-ba75-47d7-9841-f460c2ad6935) |
 | WONKA: SweeTarts 3D Game | 3D | | | [Open](https://ooooooooo.ooo/?id=b037ca1c-f209-4eb0-9a76-beeee980caec) |
 | Nickelodeon: SpongeBob SquarePants in Jellyfishin' | 2D | | | [Open](https://ooooooooo.ooo/?id=cc43d82b-f5c0-4d7c-b383-b72e48e5ff51) |
 | Fetchfido Games: 3D Pacman | 3D | | | [Open](https://ooooooooo.ooo/?id=f1a14972-4a14-e6db-270d-dadb64c8d17f) |
@@ -52,7 +52,7 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | Nickelodeon: Dora the Explorer: Backpack Adventure | 3D, Groove3D | | | [Open](https://ooooooooo.ooo/?id=0cc0f100-d457-00e6-b22d-429ee407fd8c) |
 | Nintendo: Mario's Memory Madness | 2D | | | [Open](https://ooooooooo.ooo/?id=2ce4c45e-c481-4f5a-ae7f-bc69b9d3e5e3) |
 | Nintendo: Wario's Whack Attack | 2D | | | [Open](https://ooooooooo.ooo/?id=5d22e5c5-c2b6-437f-89dd-d6cfac5008a0) |
-| Nickelodeon: Dora the Explorer: Dora's 3D Soccer | 3D, Groove3D, Flash | | | [Open](https://ooooooooo.ooo/?id=1814eb27-7663-eea2-e702-8d9a12a0334a) |
+| Nickelodeon: Dora the Explorer: Dora's 3D Soccer | 3D, Groove3D, Flash | | | [Open](https://ooooooooo.ooo/?id=1814eb27-7663-eea2-e702-8d9a12a0334a&path=static.nickjr.com%2Fgame%2Fassets%2Fdora_soccer%2FdoraRC7.dcr) |
 
 ## Partial
 
@@ -83,7 +83,7 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | Intel IFX Demo: Solar System | 3D | | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
 | Intel IFX Demo: Web Banner | 3D | | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
 | Pepworks: Bio Boxing | 3D, Groove3D, Flash | | | [Open](https://ooooooooo.ooo/?id=ca5c2ff1-9a74-449c-944f-129b73119969&path=3dgroove%2Fbox%2Fbox0.dcr) |
-| Nickelodeon: Hey Arnold! Runaway Bus | 3D, Groove3D | | | [Open](https://ooooooooo.ooo/?id=6d4a30c6-95e5-4777-9fa1-ec7ec3cc2928) |
+| Nickelodeon: Hey Arnold! Runaway Bus | 3D, Groove3D | | | [Open](https://ooooooooo.ooo/?id=6d4a30c6-95e5-4777-9fa1-ec7ec3cc2928&path=www.nick.com%2Fgames%2Fdata%2Fheyarnold%2Fha_3d%2FNICKHA%7E2.dcr) |
 | Miniclip: Age of Speed | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=53087736-569b-4f5b-929b-3717a8ce740d) |
 | Shockwave.com: Unicraft | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=e00f0394-2c96-4203-83ac-ca4a2736ea76) |
 
