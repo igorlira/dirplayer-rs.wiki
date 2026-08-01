@@ -39,7 +39,7 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | Cartoon Network: Cartoon Cartoon Summer Resort Episode 1: Pool Problems | 2D | | | [Open](https://ooooooooo.ooo/?id=94b28c64-8e59-40dd-baa3-6a2811fba368) |
 | Cartoon Network: Dexter MixMaster | 2D | | | [Open](https://ooooooooo.ooo/?id=c81a8fda-22c6-ed7b-c7cb-d7886c66bd51) |
 | Cartoon Network: Trick or Treat - Beat | 2D | | | [Open](https://web.archive.org/web/20050208002316/http://www.cartoonnetwork.com/games/adventure/cc/trickortreatbeat/) |
-| Pepworks: Leo's Great Day II | 3D, Groove3D, Flash | | | [Open](https://ooooooooo.ooo/?id=ae8b828b-ba75-47d7-9841-f460c2ad6935) |
+| Pepworks: Leo's Great Day II | 3D, Groove3D, Flash | | | [Open](https://web.archive.org/web/20020805154057/http://www.pepworks.com/leo3d/) |
 | WONKA: SweeTarts 3D Game | 3D | | | [Open](https://ooooooooo.ooo/?id=b037ca1c-f209-4eb0-9a76-beeee980caec) |
 | Nickelodeon: SpongeBob SquarePants in Jellyfishin' | 2D | | | [Open](https://ooooooooo.ooo/?id=cc43d82b-f5c0-4d7c-b383-b72e48e5ff51) |
 | Fetchfido Games: 3D Pacman | 3D | | | [Open](https://ooooooooo.ooo/?id=f1a14972-4a14-e6db-270d-dadb64c8d17f) |
@@ -52,7 +52,14 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | Nickelodeon: Dora the Explorer: Backpack Adventure | 3D, Groove3D | | | [Open](https://ooooooooo.ooo/?id=0cc0f100-d457-00e6-b22d-429ee407fd8c) |
 | Nintendo: Mario's Memory Madness | 2D | | | [Open](https://ooooooooo.ooo/?id=2ce4c45e-c481-4f5a-ae7f-bc69b9d3e5e3) |
 | Nintendo: Wario's Whack Attack | 2D | | | [Open](https://ooooooooo.ooo/?id=5d22e5c5-c2b6-437f-89dd-d6cfac5008a0) |
-| Nickelodeon: Dora the Explorer: Dora's 3D Soccer | 3D, Groove3D, Flash | | | [Open](https://ooooooooo.ooo/?id=1814eb27-7663-eea2-e702-8d9a12a0334a&path=static.nickjr.com%2Fgame%2Fassets%2Fdora_soccer%2FdoraRC7.dcr) |
+| Nickelodeon: Dora the Explorer: Dora's 3D Soccer | 3D, Groove3D, Flash | | | [Open](https://ooooooooo.ooo/?id=1814eb27-7663-eea2-e702-8d9a12a0334a) |
+| Cartoon Network: All Monsters Attack! | 2D, Flash | | | [Open](https://ooooooooo.ooo/?id=f8b9df98-ea8e-4ca9-07a3-7a0107aa4da0) |
+| Hot Wheels: X-V Racers Off-Road Challenge (Rocky Mountain Highway) | 2D | | | [Open](https://web.archive.org/web/19991127231540fw_/http://hotwheels.com/speedcity/raceway/rw_xvmountain.asp) |
+| Hot Wheels: X-V Racers Off-Road Challenge (Swamp Stomp) | 2D | | | [Open](https://web.archive.org//web/19991128005436fw_/http://hotwheels.com/speedcity/raceway/rw_xvswamp.asp) |
+| Hot Wheels: X-V Racers Off-Road Challenge (Desert Drag Strip) | 2D | | | [Open](https://web.archive.org/web/19991127163638fw_/http://hotwheels.com/speedcity/raceway/rw_xvdesertframe.html) |
+| NabiscoWorld mini MINIGOLF | 2D | | | [Open](https://web.archive.org/web/20021011100658/http://www.nabiscoworld.com/games/nw_shock_nwmm.htm) |
+| NabiscoWorld Mini-Golf | 2D | | | [Open](https://web.archive.org/web/20010607072718/http://www.nabiscoworld.com/games/nw_shock_nwmg.htm) |
+| Candystand: Miniature Golf | 2D | | | [Open](https://ooooooooo.ooo/?id=83be04f3-975d-4a3b-9d7b-2f23b524849a&path=candystand.com%2Fshock%2Fcsmgmain.dcr) |
 
 ## Partial
 
@@ -83,27 +90,26 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | Intel IFX Demo: Solar System | 3D | | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
 | Intel IFX Demo: Web Banner | 3D | | | [Open](http://download.macromedia.com/pub/director/intel_examples/intel.zip) |
 | Pepworks: Bio Boxing | 3D, Groove3D, Flash | | | [Open](https://ooooooooo.ooo/?id=ca5c2ff1-9a74-449c-944f-129b73119969&path=3dgroove%2Fbox%2Fbox0.dcr) |
-| Nickelodeon: Hey Arnold! Runaway Bus | 3D, Groove3D | | | [Open](https://ooooooooo.ooo/?id=6d4a30c6-95e5-4777-9fa1-ec7ec3cc2928&path=www.nick.com%2Fgames%2Fdata%2Fheyarnold%2Fha_3d%2FNICKHA%7E2.dcr) |
+| Nickelodeon: Hey Arnold! Runaway Bus | 3D, Groove3D | | | [Open](https://ooooooooo.ooo/?id=6d4a30c6-95e5-4777-9fa1-ec7ec3cc2928) |
 | Miniclip: Age of Speed | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=53087736-569b-4f5b-929b-3717a8ce740d) |
 | Shockwave.com: Unicraft | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=e00f0394-2c96-4203-83ac-ca4a2736ea76) |
+| iconnicholson: Snowcraft | 2D | | moving animation looks off | [Open](https://ooooooooo.ooo/?id=d88f1aca-6124-4cd4-821e-28fbda89361c) |
+| Cartoon Network: Battle Ready | 2D, Flash | | mission preview starts at wrong frame and replays once | [Open](https://ooooooooo.ooo/?id=dbb21635-b0d5-78d9-a749-c4778a07e698) |
+| The Metal Box: Merlin's Revenge Episode 1 | 2D | | | [Open](https://themetalbox.com/index.php?page=merlin_1) |
+| The Metal Box: Merlin's Revenge Episode 2 | 2D | | | [Open](https://themetalbox.com/index.php?page=merlin_2) |
+| The Metal Box: Merlin's Revenge Episode 3 | 2D | | | [Open](https://themetalbox.com/index.php?page=merlin_3) |
+| Hot Tamales: Heatwave Racing | 3D | | | [Open](https://web.archive.org/web/20040926014409if_/http://www.hottamales.com/arcade/tracks/race.php?track=daytona) |
+| Candystand: Life Savers Pineapple Treasure Hunt | 2D, Flash | | | [Open](https://ooooooooo.ooo/?id=91ceffbf-b767-4683-a553-b632ea7ffd30&path=www.candystand.com%2Fshock%2Flsthmain.dcr) |
 
 ## Broken
 
 | Movie | Type | Test | Comments | Open |
 | :-- | :-- | :--: | :-- | :-- |
-| Neopets (game 356) | 3D, Flash | | Script error | [Open](https://www.neopets.com/games/dgs/play_shockwave.phtml?va=&game_id=356&nc_referer=&age=1&hiscore=&sp=0&questionSet=&r=4116544&&width=480&height=460&quality=high) |
-| Neopets (game 386) | 2D, Flash | | Error decoding score data | [Open](https://www.neopets.com/games/dgs/play_shockwave.phtml?va=&game_id=386&nc_referer=&age=1&hiscore=&sp=0&questionSet=&r=3530913&&width=600&height=456&quality=high) |
-| NabiscoWorld Mini-Golf | 2D | | Script error | [Open](https://web.archive.org/web/20020802065721/http://www.nabiscoworld.com/games/nw_shock_nwmg.htm) |
-| NabiscoWorld CandyStand Mini-Golf | 2D | | Script error | [Open](https://web.archive.org/web/20060128114250/http://www.candystand.com/play.do?id=17857) |
-| NabiscoWorld Mini Mini-Golf | 2D | | Script error | [Open](https://web.archive.org/web/20020802065224/http://www.nabiscoworld.com/games/nw_shock_nwmm.htm) |
+| Neopets: Dice Escape | 3D, Flash | | Script error | [Open](https://www.neopets.com/games/dgs/play_shockwave.phtml?va=&game_id=356&nc_referer=&age=1&hiscore=&sp=0&questionSet=&r=4116544&&width=480&height=460&quality=high) |
+| Neopets: Attack of the Slorgs | 2D, Flash | | Error decoding score data | [Open](https://www.neopets.com/games/dgs/play_shockwave.phtml?va=&game_id=386&nc_referer=&age=1&hiscore=&sp=0&questionSet=&r=3530913&&width=600&height=456&quality=high) |
 | Motocross Fever | 3D, Flash | | Script error | [Open](https://web.archive.org/web/20060812015517/http://www.miniclip.com/games/motocross-fever/en/) |
 | Snowboard Madness | 3D, Havok, Flash | | Script error | [Open](https://web.archive.org/web/20070101065802/http://www.miniclip.com/games/snowboard-madness/en/) |
 | Jet Ski | 3D, Flash | | Script error | [Open](https://web.archive.org/web/20070101060622/http://www.miniclip.com/games/jet-ski/en/) |
 | Power Boat | 3D, Havok, Flash | | Script error | [Open](https://web.archive.org/web/20070101155838/http://www.miniclip.com/games/power-boat/en/) |
 | Snowball Warfare | 3D, Flash | | Script error | [Open](https://web.archive.org/web/20070101163434/http://www.miniclip.com/games/snowball-warfare/en/) |
 | World Cup Soccer | 3D, Flash | | Script error | [Open](https://web.archive.org/web/20060719113152/http://www.miniclip.com/games/world-cup-soccer/en/) |
-| Snowcraft | 2D | | Script error | [Open](https://web.archive.org/web/20050301004144/http://www.nny.com/snowcraft/snowcraft.htm) |
-| Heatwave Racing | 3D | | Script error | [Open](https://web.archive.org/web/20040926014409if_/http://www.hottamales.com/arcade/tracks/race.php?track=daytona) |
-| Hot Wheels: X-V Racers Off-Road Challenge (Rocky Mountain Highway) | 2D | | Script error | [Open](https://web.archive.org/web/19991127231540fw_/http://hotwheels.com/speedcity/raceway/rw_xvmountain.asp) |
-| Hot Wheels: X-V Racers Off-Road Challenge (Swamp Stomp) | 2D | | Script error | [Open](https://web.archive.org//web/19991128005436fw_/http://hotwheels.com/speedcity/raceway/rw_xvswamp.asp) |
-| Hot Wheels: X-V Racers Off-Road Challenge (Desert Drag Strip) | 2D | | Script error | [Open](https://web.archive.org/web/19991127163638fw_/http://hotwheels.com/speedcity/raceway/rw_xvdesertframe.html) |
