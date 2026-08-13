@@ -1,4 +1,4 @@
-Type tags: **2D**, **Flash**, **3D**, **Havok**, **Physix**, **Groove3D** — a movie can combine several.
+Type tags: **2D**, **Flash**, **3D**, **Havok**, **PhysX**, **Groove3D** — a movie can combine several.
 
 Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 
@@ -60,16 +60,17 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | NabiscoWorld mini MINIGOLF | 2D | | | [Open](https://web.archive.org/web/20021011100658/http://www.nabiscoworld.com/games/nw_shock_nwmm.htm) |
 | NabiscoWorld Mini-Golf | 2D | | | [Open](https://web.archive.org/web/20010607072718/http://www.nabiscoworld.com/games/nw_shock_nwmg.htm) |
 | Candystand: Miniature Golf | 2D | | | [Open](https://ooooooooo.ooo/?id=83be04f3-975d-4a3b-9d7b-2f23b524849a&path=candystand.com%2Fshock%2Fcsmgmain.dcr) |
+| Candystand: Donkey Kong Country Barrel Maze | 2D | | | [Open](https://ooooooooo.ooo/?id=0a118c9a-f6a9-4426-a864-8878c7cfa581) |
 
 ## Partial
 
 | Movie | Type | Test | Comments | Open |
 | :-- | :-- | :--: | :-- | :-- |
-| LEGO SuperSonic RC | 3D, Havok | ✅ | | [Open](https://web.archive.org/web/20050111103701/http://cache.lego.com:80/eng/games/racers/supersonic/game.dcr) |
+| LEGO SuperSonic RC | 3D, Havok | ✅ | | [Open](https://ooooooooo.ooo/?id=3557a2d0-139f-4a9b-9823-92ec3ec52c55) |
 | Hobie in de Dierentuin | 2D | | | |
 | Mobiles Disco | 2D | ✅ | | [Open](https://web.archive.org/web/20010510022454/http://www.sulake.com/mobiles/dcr_int_0519b_e/20000201_mobiles_disco.dcr) |
 | Lumisota | 2D | ✅ | | [Open](https://web.archive.org/web/20011207232510/http://www.sulake.com/lumisota/dcr18a/20000406_lumisota.dcr) |
-| Rasterwerks Phosphor | 3D | | | [Open](https://web.archive.org/web/20091106101951/http://www2.rasterwerks.com/game/phosphor/beta2.asp) |
+| Rasterwerks Phosphor | 3D | | | [Open](https://hackahobo.info/games.php?game=phosphor) |
 | Miniclip: FFX Runner (On The Run) | 3D, Havok | | | [Open](https://ooooooooo.ooo/?id=2db87827-c3aa-4c49-86e5-2a650376fb88) |
 | Gorillaz: Final Drive | 3D, Havok | ✅ | | [Open](https://ooooooooo.ooo/?id=2ceb9b3d-f70e-4dc5-a956-c39dc2bd564c) |
 | Neopets: Hannah and the Pirate Cave | 2D, Flash | | | [Open](https://www.neopets.com/games/dgs/play_shockwave.phtml?va=&game_id=349&nc_referer=&age=1&hiscore=&sp=0&questionSet=&r=8809268&&width=600&height=440&quality=high) |
@@ -100,6 +101,10 @@ Test column: ✅ = an automated e2e test exists under `vm-rust/tests/e2e`.
 | The Metal Box: Merlin's Revenge Episode 3 | 2D | | | [Open](https://themetalbox.com/index.php?page=merlin_3) |
 | Hot Tamales: Heatwave Racing | 3D | | | [Open](https://web.archive.org/web/20040926014409if_/http://www.hottamales.com/arcade/tracks/race.php?track=daytona) |
 | Candystand: Life Savers Pineapple Treasure Hunt | 2D, Flash | | | [Open](https://ooooooooo.ooo/?id=91ceffbf-b767-4683-a553-b632ea7ffd30&path=www.candystand.com%2Fshock%2Flsthmain.dcr) |
+| Miniclip: Age of Speed 2 | 3D, Havok | | | [Open](https://hackahobo.info/games.php?game=ageofspeed2) |
+| Miniclip: Agent FreeRide | 3D, PhysX | | | [Open](https://hackahobo.info/games.php?game=agentfreeride) |
+| Miniclip: Agent FreeRide 2 | 3D, PhysX | | | [Open](https://hackahobo.info/games.php?game=agentfreeride2) |
+| Miniclip: Area Zero | 3D, PhysX | | | [Open](https://hackahobo.info/games.php?game=areazero) |
 
 ## Broken
 
